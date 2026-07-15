@@ -1,62 +1,47 @@
 # Website Content Editing Guide
 
-This Wiki is the editable content source for the 1flowbase website. Homepage scenes are normal Wiki pages: open one, click **Edit**, change the text or image links, and save.
+The `Home` page is the website link directory. Homepage carousel content is maintained in one Wiki page per language.
 
-## Page naming
+## Manage blog and documentation links
 
-Homepage scene pages use a flat name so GitHub Wiki can display and edit them:
-
-```text
-Website-Home-<Scene>.md       # English
-Website-Home-<Scene>-CN.md    # Simplified Chinese
-```
-
-Future article pages should use:
-
-```text
-Website-Article-<Slug>.md
-Website-Article-<Slug>-CN.md
-```
-
-## Homepage page format
+Edit [Home](Home), then add normal Markdown links under either section:
 
 ```markdown
----
-scene: example-scene
-lang: en
-order: 40
-eyebrow: Example capability
-enabled: true
-detailUrl: https://example.com/full-guide
-detailLabel: Read the full guide
----
+## Blog Directory
 
-# A short scene title
+- [Article title](https://example.com/article)
 
-A concise homepage description.
+## Documentation Directory
 
-## Highlights
-
-- First concrete benefit
-- Second concrete benefit
-
-## Gallery
-
-![Accessible image description](assets/home/example-scene/image-01.png "Short image caption")
-![Another image description](https://example.com/image-02.png "Another caption")
+- [Document title](https://example.com/document)
 ```
 
-Only the small frontmatter block is machine metadata. The title, description, highlights, and gallery remain normal readable Markdown.
+The linked content may live in the `1flowbase` Wiki, the website, or another stable public location. Keep the section headings unchanged because the website navigation links directly to them.
+
+## Manage the homepage carousel
+
+- Chinese: [Website-Home-Showcase-CN](Website-Home-Showcase-CN)
+- English: [Website-Home-Showcase](Website-Home-Showcase)
+
+Each carousel item is one level-two title followed by one image:
+
+```markdown
+## A short slide title
+
+![Accessible image description](assets/home/example/image.png)
+```
+
+Add another `##` title and image to append a slide. The website displays the image first and its title below it.
 
 ## Image sources
 
 Two image forms are supported:
 
-1. Wiki repository assets such as `assets/home/example-scene/image.png`. The website build copies these files into its own static deployment.
-2. Absolute `https://` image URLs. These remain external links and are loaded from their original host.
+1. Wiki repository assets such as `assets/home/example/image.png`.
+2. Absolute `https://` image URLs, including images pasted into the GitHub Wiki editor.
 
-Use repository assets for stable product screenshots. Use external URLs only when the original host is reliable.
+Repository assets are copied into the static website deployment. External image URLs remain hosted by their original provider.
 
 ## Publishing
 
-Saving a Wiki page updates the content source. The website deployment workflow periodically rebuilds the static site, or it can be run manually for an immediate refresh.
+Saving a Wiki page updates the content source. The website deployment runs automatically within 30 minutes, or the **Deploy Website** workflow can be run manually for an immediate refresh.

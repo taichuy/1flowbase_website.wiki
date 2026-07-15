@@ -1,10 +1,14 @@
 ## Website Content
 
-- [Content home](Home)
+- [Website directory](Home)
 - [Editing guide](Website-Content-Guide)
 
-### Homepage
+### Homepage Showcase
 
-- Multimodal vision: [中文](Website-Home-Multimodal-Vision-CN) / [EN](Website-Home-Multimodal-Vision)
-- Fusion review: [中文](Website-Home-Fusion-Review-CN) / [EN](Website-Home-Fusion-Review)
-- Smart routing: [中文](Website-Home-Smart-Routing-CN) / [EN](Website-Home-Smart-Routing)
+- [中文](Website-Home-Showcase-CN)
+- [English](Website-Home-Showcase)
+
+### Link Directories
+
+- [Blog directory](Home#blog-directory)
+- [Documentation directory](Home#documentation-directory)
