@@ -31,7 +31,7 @@ Each carousel item is one level-two title followed by one image:
 ![Accessible image description](assets/home/example/image.png)
 ```
 
-Add another `##` title and image to append a slide. The website displays the image first and its title below it.
+Add another `##` title and image to append a slide. The website displays the title above its image and advances every two seconds. Visitors can use the overlay arrows or segmented progress controls to switch slides.
 
 ## Image sources
 
