@@ -11,4 +11,4 @@
 ### Link Directories
 
 - [Blog directory](Home#blog-directory)
-- [Documentation directory](Home#documentation-directory)
+- [Documentation directory](Documentation-Directory)

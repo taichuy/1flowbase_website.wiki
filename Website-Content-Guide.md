@@ -2,21 +2,34 @@
 
 The `Home` page is the website link directory. Homepage carousel content is maintained in one Wiki page per language.
 
-## Manage blog and documentation links
+## Manage blog links
 
-Edit [Home](Home), then add normal Markdown links under either section:
+Edit [Home](Home), then add normal Markdown links under the blog section:
 
 ```markdown
 ## Blog Directory
 
 - [Article title](https://example.com/article)
 
-## Documentation Directory
-
-- [Document title](https://example.com/document)
 ```
 
-The linked content may live in the `1flowbase` Wiki, the website, or another stable public location. Keep the section headings unchanged because the website navigation links directly to them.
+Keep the section heading unchanged because the website directory links directly to it.
+
+## Manage website documentation
+
+Edit [Documentation Directory](Documentation-Directory). Tutorial bodies remain in the main `1flowbase` Wiki; the directory only controls their category, order, stable website slug, and Chinese/English pairing.
+
+Use one `English | 中文` level-three heading per category, followed by this table shape:
+
+```markdown
+### Use cases | 使用场景
+
+| Slug | 中文 | English |
+| --- | --- | --- |
+| `example-guide` | [中文标题](https://github.com/taichuy/1flowbase/wiki/Example-CN) | [English title](https://github.com/taichuy/1flowbase/wiki/Example) |
+```
+
+Use `—` when a translation does not exist yet. The website build fails with a clear error if a slug, source link, or linked Wiki page is invalid.
 
 ## Manage the homepage carousel
 

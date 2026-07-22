@@ -18,18 +18,14 @@ This page is the editable link directory for the 1flowbase website. Blog posts a
 
 ## Documentation Directory
 
-- [1flowbase 主文档目录](https://github.com/taichuy/1flowbase/wiki)
-- [控制台路由注册 — 中文](https://github.com/taichuy/1flowbase/wiki/Console-Route-Registry-Route-Registration-CN)
-- [Fusion 多模型工作流 — 中文](https://github.com/taichuy/1flowbase/wiki/Fusion-Style-Workflow-CN)
-- [Fusion multi-model workflow — English](https://github.com/taichuy/1flowbase/wiki/Fusion-Style-Workflow)
-- [让 GLM 5.2 在 Claude Code 中看图 — 中文](https://github.com/taichuy/1flowbase/wiki/Make-GLM-5.2-See-Images-in-Claude-Code-with-1flowbase-CN)
-- [Give GLM 5.2 vision in Claude Code — English](https://github.com/taichuy/1flowbase/wiki/Make-GLM-5.2-See-Images-in-Claude-Code-with-1flowbase)
-- [智能 LLM 路由 — 中文](https://github.com/taichuy/1flowbase/wiki/Smart-LLM-Routing-for-AI-Agents-CN)
-- [Smart LLM routing — English](https://github.com/taichuy/1flowbase/wiki/Smart-LLM-Routing-for-AI-Agents)
-- [Schema UI 分层 — 中文](https://github.com/taichuy/1flowbase/wiki/Schema-UI-Layering-CN)
+- [Website documentation directory](Documentation-Directory)
+- [English website documentation](https://1flowbase-website.taichu2021.workers.dev/docs/)
+- [中文官网文档](https://1flowbase-website.taichu2021.workers.dev/zh/docs/)
+- [Software license](https://1flowbase-website.taichu2021.workers.dev/license/)
+- [软件许可协议](https://1flowbase-website.taichu2021.workers.dev/zh/license/)
 
 ## Directory Rules
 
 - `Blog Directory` and `Documentation Directory` are the stable website navigation targets.
-- Content may live in either repository; this page only manages titles and links.
+- Tutorial bodies live in the main project Wiki. `Documentation-Directory` controls their website category, order, slug, and language pairing.
 - Keep the two section headings unchanged so existing website links remain valid.
