@@ -15,6 +15,13 @@ Each tutorial row uses one stable website slug and may provide a Chinese page, a
 | `smart-routing` | [智能 LLM 路由](https://github.com/taichuy/1flowbase/wiki/Smart-LLM-Routing-for-AI-Agents-CN) | [Smart LLM Routing for AI Agents](https://github.com/taichuy/1flowbase/wiki/Smart-LLM-Routing-for-AI-Agents) |
 | `token-bom` | [Claude Code Agent 的 Token BOM](https://github.com/taichuy/1flowbase/wiki/Token-Bill-of-Materials-for-Claude-Code-Agents-CN) | [Token Bill of Materials for Claude Code Agents](https://github.com/taichuy/1flowbase/wiki/Token-Bill-of-Materials-for-Claude-Code-Agents) |
 
+### Evaluation checklists | 场景评估清单
+
+| Slug | 中文 | English |
+| --- | --- | --- |
+| `gateway-evaluation` | [评估自托管 AI 网关](https://github.com/taichuy/1flowbase/wiki/Evaluate-a-Self-Hosted-AI-Gateway-CN) | [Evaluate a Self-Hosted AI Gateway](https://github.com/taichuy/1flowbase/wiki/Evaluate-a-Self-Hosted-AI-Gateway) |
+| `run-review-evaluation` | [构建 AI 运行评审原型](https://github.com/taichuy/1flowbase/wiki/Prototype-an-AI-Run-Review-App-CN) | [Prototype an AI Run Review App](https://github.com/taichuy/1flowbase/wiki/Prototype-an-AI-Run-Review-App) |
+
 ### Engineering | 工程手册
 
 | Slug | 中文 | English |

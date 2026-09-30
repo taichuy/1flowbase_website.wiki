@@ -10,8 +10,11 @@ This page is the editable link directory for the 1flowbase website. Blog posts a
 
 ## Blog Directory
 
-- [中文官网博客](https://1flowbase-website.taichu2021.workers.dev/zh/blog/)
-- [Website blog](https://1flowbase-website.taichu2021.workers.dev/blog/)
+- [A self-hosted AI gateway for small application teams](https://1flowbase.taichuy.com/blog/self-hosted-ai-gateway-for-small-teams/) / [小型应用团队何时需要自托管 AI 网关？](https://1flowbase.taichuy.com/zh/blog/self-hosted-ai-gateway-for-small-teams/)
+- [From AI run logs to an internal review app](https://1flowbase.taichuy.com/blog/from-ai-run-logs-to-review-app/) / [从 AI 运行日志到内部评审应用](https://1flowbase.taichuy.com/zh/blog/from-ai-run-logs-to-review-app/)
+
+- [中文官网博客](https://1flowbase.taichuy.com/zh/blog/)
+- [Website blog](https://1flowbase.taichuy.com/blog/)
 - [Git Workspaces for Multi-Agent Development — 中文](https://github.com/taichuy/1flowbase/wiki/Git-Workspaces-for-Multi-Agent-Development-CN)
 - [Token Bill of Materials for Claude Code Agents — 中文](https://github.com/taichuy/1flowbase/wiki/Token-Bill-of-Materials-for-Claude-Code-Agents-CN)
 - [Token Bill of Materials for Claude Code Agents — English](https://github.com/taichuy/1flowbase/wiki/Token-Bill-of-Materials-for-Claude-Code-Agents)
@@ -19,10 +22,10 @@ This page is the editable link directory for the 1flowbase website. Blog posts a
 ## Documentation Directory
 
 - [Website documentation directory](Documentation-Directory)
-- [English website documentation](https://1flowbase-website.taichu2021.workers.dev/docs/)
-- [中文官网文档](https://1flowbase-website.taichu2021.workers.dev/zh/docs/)
-- [Software license](https://1flowbase-website.taichu2021.workers.dev/license/)
-- [软件许可协议](https://1flowbase-website.taichu2021.workers.dev/zh/license/)
+- [English website documentation](https://1flowbase.taichuy.com/docs/)
+- [中文官网文档](https://1flowbase.taichuy.com/zh/docs/)
+- [Software license](https://1flowbase.taichuy.com/license/)
+- [软件许可协议](https://1flowbase.taichuy.com/zh/license/)
 
 ## Directory Rules
 
