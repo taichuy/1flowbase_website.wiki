@@ -1,6 +1,6 @@
 # Documentation Directory
 
-This page controls the documentation shown on the 1flowbase website. Tutorial bodies stay in the [main 1flowbase Wiki](https://github.com/taichuy/1flowbase/wiki); the website imports the linked Markdown whenever it builds.
+This page controls the documentation shown on the 1flowbase website. Tutorial and license pages may live in either the [main 1flowbase Wiki](https://github.com/taichuy/1flowbase/wiki) or the [website Wiki](https://github.com/taichuy/1flowbase_website/wiki); the website imports the linked Markdown whenever it builds.
 
 Each tutorial row uses one stable website slug and may provide a Chinese page, an English page, or both. Keep the table headings and the `English | 中文` category title format unchanged.
 
@@ -34,7 +34,7 @@ Each tutorial row uses one stable website slug and may provide a Chinese page, a
 
 | 中文 | English |
 | --- | --- |
-| [1flowbase 软件许可与权利声明（中文）](https://github.com/taichuy/1flowbase/wiki/1flowbase%E2%80%90License%E2%80%90Agreement_cn) | [Software License and Rights Notice (English)](https://github.com/taichuy/1flowbase/wiki/1flowbase-License-Agreement) |
+| [1flowbase 开源与社区许可协议说明](https://github.com/taichuy/1flowbase_website/wiki/License-Agreement-CN) | [1flowbase Open-Source and Community License](https://github.com/taichuy/1flowbase_website/wiki/License-Agreement) |
 
 ## Editing workflow
 
